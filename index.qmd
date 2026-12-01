@@ -210,7 +210,7 @@ window.addEventListener("load", function () {
     border-radius: 12px;
     padding: 1rem 1.5rem;
   ">
-    <span class="data-style">Data</span><span class="soc-style">SOC</span> es el Centro de Datos Sociales de la Facultad de Ciencias Sociales de la Universidad de Chile. Su objetivo es posicionar a FACSO como un referente en el análisis, procesamiento, gestión y transferencia de datos sociales, en un marco de ciencia abierta, guiado por altos estándares conceptuales, metodológicos y éticos. 
+    <span class="data-style">Data</span><span class="soc-style">SOC</span> es un proyecto que busca posicionar a FACSO como un referente en el análisis, procesamiento, gestión y transferencia de datos sociales, en un marco de ciencia abierta, guiado por altos estándares conceptuales, metodológicos y éticos. 
   </p>
 </div>
 
